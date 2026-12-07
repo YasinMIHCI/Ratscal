@@ -1,0 +1,20 @@
+# Godot 4 cache/import — regenerated locally, never needed by Claude
+.godot/
+*.translation
+
+# Exports/builds
+builds/
+export_presets.cfg.import
+*.exe
+*.pck
+*.apk
+*.aab
+*.zip
+
+# EOS credentials — never let this reach any tool
+.env
+
+# Editor/OS cruft
+.vscode/
+.DS_Store
+*.tmp
