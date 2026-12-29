@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./addons/gd-eos/bin/**)",
+      "Bash(rm -rf:*)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "file=$(jq -r '.tool_input.file_path' 2>/dev/null); if [[ \"$file\" == *.gd ]]; then $CLAUDE_PROJECT_DIR/scripts/dev/check_project.sh; fi"
+          }
+        ]
+      }
+    ]
+  }
+}

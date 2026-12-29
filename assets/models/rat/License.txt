@@ -1,0 +1,11 @@
+Model Information:
+* title:	Rat Dancing
+* source:	https://sketchfab.com/3d-models/rat-dancing-fad3e5dbe6694521934ab5a4e1ef840d
+* author:	Darkamemaster (https://sketchfab.com/rodrigoulisesvelizsorto)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Rat Dancing" (https://sketchfab.com/3d-models/rat-dancing-fad3e5dbe6694521934ab5a4e1ef840d) by Darkamemaster (https://sketchfab.com/rodrigoulisesvelizsorto) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

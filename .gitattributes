@@ -1,0 +1,8 @@
+# Same line endings everywhere (the .sh files must stay LF)
+* text=auto eol=lf
+*.dll binary
+*.so binary
+*.glb binary
+*.bin binary
+*.blend binary
+*.ogg binary

@@ -1,0 +1,25 @@
+Musiques des emotes (Ratscal) — à remplir par le propriétaire
+=============================================================
+
+Déposez ici UNE musique par emote, nommée exactement comme l'id de l'emote,
+en .ogg (conseillé), .mp3 ou .wav :
+
+    danse_du_rat.ogg     1. La danse du rat
+    disco.ogg            2. Disco
+    boxe.ogg             3. La boxe
+    chaise.ogg           4. La chaise invisible
+    mort.ogg             5. Faire le mort
+    dragon.ogg           6. La danse du dragon
+
+Pas de fichier = l'emote se fait en silence (rien ne casse).
+
+- La musique boucle tant que le rat fait l'emote (il s'arrête en bougeant).
+- Les autres l'entendent depuis le rat qui danse (son positionnel, ~4 m à
+  plein volume, audible jusqu'à ~22 m), seulement quand ils le voient ;
+  le danseur l'entend à plein volume. Bus « Music » : le curseur Musique
+  des options règle son volume.
+- Ouvrez le projet dans l'éditeur Godot après avoir ajouté un fichier : il
+  l'importe (sinon le jeu ne le voit pas). Pour l'.exe, ré-exportez.
+- Mettez une ligne dans CREDITS.md pour chaque musique (auteur, licence).
+- La liste des emotes est RatAvatar.EMOTES (scripts/house/rat_avatar.gd) ;
+  le dossier est AudioManager.EMOTE_MUSIC_DIR.

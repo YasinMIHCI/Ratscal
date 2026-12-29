@@ -18,3 +18,15 @@ export_presets.cfg.import
 .vscode/
 .DS_Store
 *.tmp
+
+# Builds go to the GitHub releases, not into the repository
+Build_Windows/
+
+# 200 MB of before / after screenshots, local only
+docs/comparaison_graphique/
+
+# The editor's copies of the loaded plugin
+addons/gd-eos/bin/**/~*
+
+# Personal Claude Code settings
+.claude/settings.local.json

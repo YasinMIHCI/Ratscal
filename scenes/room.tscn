@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ghhukvyd657h"]
+
+[ext_resource type="Script" uid="uid://bt57dc0d7p8fk" path="res://scripts/room_visuals_setup.gd" id="1_ffxv4"]
+[ext_resource type="Script" uid="uid://bm61f6tqtbvg" path="res://scripts/player_look.gd" id="2_85yof"]
+
+[node name="root" type="Node3D" unique_id=1376696252]
+script = ExtResource("1_ffxv4")
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1822692597]
+script = ExtResource("2_85yof")
+
+[node name="PlayerCollision" type="CollisionShape3D" parent="Player" unique_id=1892008943]
+
+[node name="Head" type="Node3D" parent="Player" unique_id=1329088003]
+
+[node name="Camera3D" type="Camera3D" parent="Player/Head" unique_id=1014263453]
+current = true

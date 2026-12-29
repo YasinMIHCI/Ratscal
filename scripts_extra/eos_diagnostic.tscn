@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c2pedxiwx6j6x"]
+
+[ext_resource type="Script" uid="uid://bm8v6t6iop4du" path="res://scripts_extra/eos_diagnostic.gd" id="1"]
+
+[node name="EOSDiagnostic" type="Node" unique_id=1196190194]
+script = ExtResource("1")
