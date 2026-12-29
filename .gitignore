@@ -19,8 +19,10 @@ export_presets.cfg.import
 .DS_Store
 *.tmp
 
-# Builds go to the GitHub releases, not into the repository
+# Raw builds stay local (GitHub refuses files over 100 MB, the .exe is 133):
+# only the zip to share goes online, in release/
 Build_Windows/
+!release/Ratscal_Windows.zip
 
 # 200 MB of before / after screenshots, local only
 docs/comparaison_graphique/

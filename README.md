@@ -7,6 +7,11 @@ d'accord, on ment. 18 mini-jeux, un classement, un podium.
 Fait avec Godot 4.6 (moteur Compatibility), en ligne par Epic Online Services (P2P, aucun
 serveur à louer, aucun compte à créer).
 
+## Télécharger (Windows)
+
+**[Ratscal_Windows.zip](https://github.com/YasinMIHCI/Ratscal/raw/main/release/Ratscal_Windows.zip)** (70 Mo).
+Décompressez-le en entier avant de lancer le jeu. Tout le monde doit avoir la même version.
+
 ## Jouer
 
 1. Lancez `Ratscal.exe` (les DLL à côté doivent rester avec lui).
